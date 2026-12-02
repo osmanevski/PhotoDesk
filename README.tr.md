@@ -3,7 +3,7 @@
 <p align="center">Bir taramada çok fotoğraf. Her fotoğrafın hikâyesi bir arada.</p>
 <p align="center"><a href="README.md">English</a> · <strong>Türkçe</strong></p>
 
-PhotoDesk, aynı taramadaki fotoğrafları ayıran, eğik kenarları düzleştiren ve yazılı arkalarını önleriyle birleştiren macOS, Windows ve Linux için yerel bir uygulamadır. Yapay zekâ kullanmadan başlayabilir; görsel yorumlama ve doğal dille düzeltme için Codex veya OpenRouter seçebilirsin. İngilizce varsayılandır; üst çubuktan Türkçe seçilir ve tercih tarayıcıda korunur.
+PhotoDesk, aynı taramadaki fotoğrafları ayıran, eğik kenarları düzleştiren ve yazılı arkalarını önleriyle birleştiren macOS, Windows ve Linux için yerel bir uygulamadır. Yapay zekâ kullanmadan başlayabilir; görsel yorumlama ve doğal dille düzeltme için Codex veya OpenRouter seçebilirsin. İngilizce varsayılandır; üst çubuktan Türkçe seçilir ve tercih tarayıcıda korunur. Tema varsayılan olarak sistemin açık/koyu görünümünü izler; üst çubuktaki düğmeyle sistem, açık ve koyu arasında geçilir, seçim tarayıcıda hatırlanır.
 
 ![Örnek çizimlerle PhotoDesk arayüzü](docs/screenshot.png)
 

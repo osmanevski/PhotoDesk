@@ -27,6 +27,7 @@ Başlamak için depoyu indirip `python3 install_macos.py` çalıştır, ardında
 - **Editable results.** Drag the four corners, rotate a print, change its pairing or filename, approve individual results, and undo the last 30 plan changes.
 - **Full-resolution exports.** Perspective correction, aligned edges, a 24-pixel separator, JPEG quality 100 with 4:4:4 chroma sampling, and source DPI metadata. Geometric operations resample pixels; JPEG is not lossless.
 - **English and Turkish.** English is the default. Change the language in the top bar; the choice is remembered in your browser. Existing batch names and notes are preserved.
+- **Light and dark.** The theme follows the system by default; the top-bar button cycles between system, light and dark, and the choice is remembered in your browser.
 
 ## Install on macOS
 
